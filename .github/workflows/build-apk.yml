@@ -17,11 +17,6 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - name: Restore Android project
-        run: |
-          base64 -d source/HabitQuest_Android_v4.zip.b64 > /tmp/habitquest.zip
-          unzip -oq /tmp/habitquest.zip -d /tmp/habitquest
-          cp -a /tmp/habitquest/HabitQuest/. .
       - name: Build debug APK
         run: gradle --no-daemon assembleDebug
       - uses: actions/upload-artifact@v4
