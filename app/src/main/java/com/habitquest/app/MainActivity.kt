@@ -113,8 +113,6 @@ fun HabitQuest(p:android.content.SharedPreferences){
     ChallengeCard("☀️","چالش روزانه","حداقل ۱ عادت در روز",if(completed>0)1 else 0,1,"هر روز")
     val weekCount=(0..6).count{d->val date=today.minusDays(d.toLong()).toString();habits.any{date in it.done}}
     ChallengeCard("📅","چالش هفتگی","در ۵ روز متفاوت از هفته عادت انجام بده",weekCount,5,"این هفته")
-    val monthCount=(1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false} + (1..today.length).count{false}
-    val monthDays=(1..today.length).count{false}
     val activeMonth=(1..today.dayOfMonth).count{d->habits.any{LocalDate.of(today.year,today.month,d).toString() in it.done}}
     ChallengeCard("🏆","چالش ماهانه","در ۲۰ روز از ماه فعال باش",activeMonth,20,"این ماه")
     val activeYear=(1..today.dayOfYear).count{d->habits.any{today.withDayOfYear(d).toString() in it.done}}
